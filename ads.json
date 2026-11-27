@@ -1,0 +1,21 @@
+{
+  "ads": [
+    {
+      "id": "welcome",
+      "title": "Your business here",
+      "text": "Reach people who use Jam. Change this text any time, no app update needed.",
+      "image": "",
+      "link": "https://example.com",
+      "button": "Learn more",
+      "color": "#1F4BFF"
+    },
+    {
+      "id": "second",
+      "title": "Second slide",
+      "text": "Up to 5 slides. Links must start with https://",
+      "link": "https://example.com/two",
+      "button": "Open",
+      "color": "#5B2BD9"
+    }
+  ]
+}
