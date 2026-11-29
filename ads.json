@@ -1,21 +1,4 @@
-{
-  "ads": [
-    {
-      "id": "welcome",
-      "title": "Your business here",
-      "text": "Reach people who use Jam. Change this text any time, no app update needed.",
-      "image": "",
-      "link": "https://example.com",
-      "button": "Learn more",
-      "color": "#1F4BFF"
-    },
-    {
-      "id": "second",
-      "title": "Second slide",
-      "text": "Up to 5 slides. Links must start with https://",
-      "link": "https://example.com/two",
-      "button": "Open",
-      "color": "#5B2BD9"
-    }
-  ]
-}
+{"ads":[
+  {"id":"ggstore1","title":"GGstore","banner":"https://raw.githubusercontent.com/Bluishgen/jam-ads/main/ggstore-banner.png","link":"https://ggstore.com.ng","color":"#0C7075"},
+  {"id":"sabiuni1","title":"SabiUni","banner":"https://raw.githubusercontent.com/Bluishgen/jam-ads/main/sabiuni-banner.png","link":"https://play.google.com/store/apps/details?id=com.sabiuni.app","color":"#12342C"}
+]}
